@@ -1,0 +1,6 @@
+fastapi
+uvicorn[standard]
+pymongo[srv]
+pydantic
+python-dotenv
+motor
